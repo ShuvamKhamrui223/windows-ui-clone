@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --accent-color: red;
+}
+
+html,
+body {
+  @apply bg-neutral-100 dark:bg-neutral-900;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+  accent-color: var(--accent-color);
+}
+
+h2 {
+  @apply text-neutral-800 dark:text-neutral-200 text-3xl capitalize;
+}
+
+label {
+  @apply text-base first-letter:uppercase text-neutral-800 dark:text-neutral-200 mb-2;
+}
+
+select {
+  @apply p-2 border capitalize text-neutral-800 border-neutral-500 dark:border-neutral-200 dark:text-neutral-200;
+}
+
+option {
+  @apply dark:text-neutral-200 dark:bg-neutral-800 p-2
+}
